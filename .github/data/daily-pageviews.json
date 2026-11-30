@@ -339,12 +339,23 @@
   "/submit.html": 1
  },
  "2026-11-29": {
-  "/": 6,
+  "/": 10,
+  "/black-dahlia.html": 1,
   "/brianna-maitland.html": 1,
   "/jason-wynn.html": 2,
   "/lian-nung.html": 1,
   "/notorious-big.html": 1,
   "/state-ohio.html": 1,
   "/zodiac.html": 1
+ },
+ "2026-11-30": {
+  "/": 13,
+  "/brianna-maitland.html": 2,
+  "/bricca-family.html": 2,
+  "/cheryl-fossyl.html": 1,
+  "/index.html": 1,
+  "/submit.html": 1,
+  "/tommy-ballard.html": 1,
+  "/villisca.html": 4
  }
 }
