@@ -370,10 +370,31 @@
   "/tom-biedenharn.html": 1
  },
  "2026-12-02": {
-  "/": 5,
-  "/black-dahlia.html": 6,
+  "/": 15,
+  "/alan-holcomb.html": 1,
+  "/amy-mihaljevic.html": 1,
+  "/anita-taylor.html": 1,
+  "/beverly-potts.html": 1,
+  "/black-dahlia.html": 8,
+  "/branson-perry.html": 1,
+  "/brianna-maitland.html": 2,
+  "/cameron-franklin.html": 1,
+  "/chelsea-johnson.html": 1,
+  "/cheryl-fossyl.html": 1,
+  "/daniel-reaves.html": 1,
+  "/jonbenet-ramsey.html": 3,
+  "/leslie-cross.html": 1,
+  "/london-harris.html": 1,
+  "/nancy-guthrie.html": 1,
   "/netherland-murders.html": 2,
+  "/springfield-three.html": 1,
   "/state-california.html": 1,
+  "/state-ohio.html": 1,
   "/zodiac.html": 1
+ },
+ "2026-12-03": {
+  "/": 11,
+  "/villisca.html": 1,
+  "/zodiac.html": 2
  }
 }
