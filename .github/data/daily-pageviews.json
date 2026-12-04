@@ -393,8 +393,12 @@
   "/zodiac.html": 1
  },
  "2026-12-03": {
-  "/": 11,
-  "/villisca.html": 1,
-  "/zodiac.html": 2
+  "/": 20
+ },
+ "2026-12-04": {
+  "/": 9,
+  "/gary-croft.html": 1,
+  "/springfield-three.html": 2,
+  "/villisca.html": 1
  }
 }
