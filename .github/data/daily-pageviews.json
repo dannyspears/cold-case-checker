@@ -396,9 +396,13 @@
   "/": 20
  },
  "2026-12-04": {
-  "/": 9,
+  "/": 10,
   "/gary-croft.html": 1,
   "/springfield-three.html": 2,
+  "/state-illinois.html": 1,
   "/villisca.html": 1
+ },
+ "2026-12-05": {
+  "/": 7
  }
 }
