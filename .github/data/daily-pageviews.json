@@ -419,7 +419,7 @@
   "/zodiac.html": 1
  },
  "2026-12-07": {
-  "/": 15,
+  "/": 16,
   "/amy-mihaljevic.html": 1,
   "/branson-perry.html": 1,
   "/donate.html": 1,
@@ -429,6 +429,15 @@
   "/linda-pierson.html": 1,
   "/notorious-big.html": 1,
   "/springfield-three.html": 1,
+  "/villisca.html": 1,
+  "/zodiac.html": 2
+ },
+ "2026-12-08": {
+  "/": 24,
+  "/donate.html": 1,
+  "/index.html": 1,
+  "/states.html": 1,
+  "/submit.html": 1,
   "/villisca.html": 1,
   "/zodiac.html": 2
  }
