@@ -622,9 +622,19 @@
   "/zodiac.html": 1
  },
  "2026-12-16": {
-  "/": 11,
+  "/": 15,
   "/black-dahlia.html": 2,
   "/dumler-family.html": 1,
-  "/villisca.html": 1
+  "/state-texas.html": 1,
+  "/villisca.html": 1,
+  "/zodiac.html": 1
+ },
+ "2026-12-17": {
+  "/": 13,
+  "/abrams-francis.html": 1,
+  "/broderick-mcghee.html": 1,
+  "/jonbenet-ramsey.html": 4,
+  "/state-ohio.html": 1,
+  "/zodiac.html": 1
  }
 }
