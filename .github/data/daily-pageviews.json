@@ -630,11 +630,18 @@
   "/zodiac.html": 1
  },
  "2026-12-17": {
-  "/": 13,
+  "/": 23,
   "/abrams-francis.html": 1,
   "/broderick-mcghee.html": 1,
   "/jonbenet-ramsey.html": 4,
+  "/state-new-york.html": 1,
   "/state-ohio.html": 1,
   "/zodiac.html": 1
+ },
+ "2026-12-18": {
+  "/": 10,
+  "/brianna-maitland.html": 1,
+  "/jonbenet-ramsey.html": 2,
+  "/state-alabama.html": 1
  }
 }
