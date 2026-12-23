@@ -665,12 +665,22 @@
   "/zodiac.html": 2
  },
  "2026-12-22": {
-  "/": 13,
+  "/": 21,
   "/beverly-jarosz.html": 1,
-  "/brianna-maitland.html": 3,
+  "/brianna-maitland.html": 4,
+  "/jonbenet-ramsey.html": 2,
+  "/lesley-sparrow.html": 1,
+  "/seth-rich.html": 2,
   "/state-indiana.html": 1,
   "/state-louisiana.html": 1,
   "/state-michigan.html": 1,
   "/state-ohio.html": 1
+ },
+ "2026-12-23": {
+  "/": 11,
+  "/asha-degree.html": 1,
+  "/keyla-weddel.html": 1,
+  "/seth-rich.html": 2,
+  "/state-louisiana.html": 1
  }
 }
