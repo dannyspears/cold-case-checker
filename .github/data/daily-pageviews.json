@@ -687,12 +687,26 @@
   "/state-louisiana.html": 1
  },
  "2026-12-24": {
-  "/": 12,
-  "/bricca-family.html": 1,
+  "/": 18,
+  "/beverly-jarosz.html": 1,
+  "/bricca-family.html": 2,
+  "/carol-zastudil.html": 1,
   "/duane-caldwell.html": 1,
   "/gene-gilbert.html": 1,
+  "/heidi-bake.html": 1,
   "/keyla-weddel.html": 1,
   "/springfield-three.html": 3,
   "/state-ohio.html": 1
+ },
+ "2026-12-25": {
+  "/": 8,
+  "/asha-degree.html": 2,
+  "/bricca-family.html": 1,
+  "/dermond-murders.html": 1,
+  "/duane-caldwell.html": 2,
+  "/greta-henson.html": 1,
+  "/lois-mccain.html": 2,
+  "/rhoda-nathan.html": 1,
+  "/state-kentucky.html": 2
  }
 }
