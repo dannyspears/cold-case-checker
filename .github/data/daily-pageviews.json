@@ -699,8 +699,8 @@
   "/state-ohio.html": 1
  },
  "2026-12-25": {
-  "/": 8,
-  "/asha-degree.html": 2,
+  "/": 13,
+  "/asha-degree.html": 3,
   "/bricca-family.html": 1,
   "/dermond-murders.html": 1,
   "/duane-caldwell.html": 2,
@@ -708,5 +708,17 @@
   "/lois-mccain.html": 2,
   "/rhoda-nathan.html": 1,
   "/state-kentucky.html": 2
+ },
+ "2026-12-26": {
+  "/": 13,
+  "/asha-degree.html": 1,
+  "/beverly-jarosz.html": 2,
+  "/christian-moretti.html": 1,
+  "/darian-woods.html": 1,
+  "/duane-caldwell.html": 1,
+  "/dumler-family.html": 1,
+  "/julie-bagby.html": 1,
+  "/state-ohio.html": 1,
+  "/zodiac.html": 2
  }
 }
