@@ -710,15 +710,30 @@
   "/state-kentucky.html": 2
  },
  "2026-12-26": {
-  "/": 13,
+  "/": 22,
   "/asha-degree.html": 1,
   "/beverly-jarosz.html": 2,
   "/christian-moretti.html": 1,
   "/darian-woods.html": 1,
-  "/duane-caldwell.html": 1,
+  "/duane-caldwell.html": 2,
   "/dumler-family.html": 1,
   "/julie-bagby.html": 1,
+  "/missy-bevers.html": 2,
+  "/rhoda-nathan.html": 1,
   "/state-ohio.html": 1,
   "/zodiac.html": 2
+ },
+ "2026-12-27": {
+  "/": 8,
+  "/asha-degree.html": 1,
+  "/branson-perry.html": 1,
+  "/bricca-family.html": 3,
+  "/camrin-starr.html": 1,
+  "/cassidy-family.html": 1,
+  "/dumler-family.html": 1,
+  "/jonbenet-ramsey.html": 2,
+  "/state-ohio.html": 1,
+  "/state-pennsylvania.html": 1,
+  "/zodiac.html": 1
  }
 }
