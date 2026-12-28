@@ -724,10 +724,10 @@
   "/zodiac.html": 2
  },
  "2026-12-27": {
-  "/": 8,
+  "/": 16,
   "/asha-degree.html": 1,
   "/branson-perry.html": 1,
-  "/bricca-family.html": 3,
+  "/bricca-family.html": 4,
   "/camrin-starr.html": 1,
   "/cassidy-family.html": 1,
   "/dumler-family.html": 1,
@@ -735,5 +735,18 @@
   "/state-ohio.html": 1,
   "/state-pennsylvania.html": 1,
   "/zodiac.html": 1
+ },
+ "2026-12-28": {
+  "/": 20,
+  "/beverly-jarosz.html": 1,
+  "/cameron-franklin.html": 1,
+  "/duane-caldwell.html": 1,
+  "/greta-henson.html": 1,
+  "/happy-thomas.html": 1,
+  "/hopper-road-murders.html": 3,
+  "/justin-moore.html": 1,
+  "/state-kentucky.html": 1,
+  "/state-west-virginia.html": 2,
+  "/submit.html": 1
  }
 }
