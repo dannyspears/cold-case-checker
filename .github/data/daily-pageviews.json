@@ -773,17 +773,34 @@
   "/zodiac.html": 1
  },
  "2026-12-31": {
-  "/": 8,
+  "/": 14,
   "/beverly-jarosz.html": 1,
   "/bricca-family.html": 1,
   "/jennifer-cohen.html": 1,
+  "/mary-pinchot-meyer.html": 1,
   "/sandra-jefferson.html": 4,
+  "/state-alaska.html": 1,
+  "/state-arkansas.html": 1,
   "/state-connecticut.html": 1,
   "/state-nevada.html": 1,
   "/state-new-hampshire.html": 1,
   "/state-new-mexico.html": 1,
   "/state-ohio.html": 1,
   "/state-south-dakota.html": 1,
-  "/state-washington.html": 1
+  "/state-washington.html": 1,
+  "/texas-killing-fields.html": 1
+ },
+ "2027-01-01": {
+  "/": 9,
+  "/beverly-jarosz.html": 1,
+  "/bricca-family.html": 1,
+  "/jonbenet-ramsey.html": 1,
+  "/netherland-murders.html": 1,
+  "/springfield-three.html": 1,
+  "/state-alabama.html": 1,
+  "/state-kentucky.html": 1,
+  "/state-maine.html": 1,
+  "/state-minnesota.html": 1,
+  "/state-pennsylvania.html": 1
  }
 }
