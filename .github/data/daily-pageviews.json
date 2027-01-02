@@ -791,10 +791,14 @@
   "/texas-killing-fields.html": 1
  },
  "2027-01-01": {
-  "/": 9,
+  "/": 14,
+  "/betty-gail-brown.html": 1,
   "/beverly-jarosz.html": 1,
   "/bricca-family.html": 1,
+  "/christian-moretti.html": 1,
+  "/dumler-family.html": 3,
   "/jonbenet-ramsey.html": 1,
+  "/mate-hines.html": 1,
   "/netherland-murders.html": 1,
   "/springfield-three.html": 1,
   "/state-alabama.html": 1,
@@ -802,5 +806,15 @@
   "/state-maine.html": 1,
   "/state-minnesota.html": 1,
   "/state-pennsylvania.html": 1
+ },
+ "2027-01-02": {
+  "/": 6,
+  "/beverly-jarosz.html": 1,
+  "/black-dahlia.html": 1,
+  "/brianna-maitland.html": 3,
+  "/springfield-three.html": 1,
+  "/state-ohio.html": 1,
+  "/states.html": 1,
+  "/zodiac.html": 1
  }
 }
